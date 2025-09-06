@@ -1,0 +1,89 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #fff;
+    color:#333;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+
+}
+.logo{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-link a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.username{
+    background: #e5f3ff;
+    padding: 8px 16px ;
+    border-radius: 10px;
+    color: #008cff;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+
+.hero{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 60px;
+}
+.hero-content{
+    flex: 1;
+    max-width: 50%;
+
+}
+.hero--content h1{
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+
+}
+.hero-content .highlight{
+    color: #0099ff;
+}
+.hero-content p{
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 30px;
+}
+.cta-btn{
+    background: linear-gradient(to right, #0099ff , #0066ff);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 15px ;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.cta-btn:hover{
+    opacity: 0.9;
+}
+.hero-image img{
+    width: 500px;
+    height: 500px;
+    max-width: 100%;
+    margin-right: 150px; ;
+}
